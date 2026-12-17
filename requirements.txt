@@ -1,0 +1,11 @@
+# Verified dependency set for HandFX 3D on Windows x64 + Python 3.11.
+# opencv-contrib-python provides the `cv2` module (superset of opencv-python)
+# and is the OpenCV package mediapipe itself depends on; installing both
+# opencv-python and opencv-contrib-python at once leads to conflicting cv2 files.
+mediapipe==1.4.0
+opencv-contrib-python==5.1.0.95
+numpy==2.4.6
+panda3d==1.10.16
+
+# Development dependencies
+pytest==9.2.0
